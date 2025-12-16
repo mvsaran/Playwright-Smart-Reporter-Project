@@ -1,0 +1,63 @@
+{
+  "runs": [],
+  "tests": {
+    "demo.spec.ts::get started link": [
+      {
+        "passed": true,
+        "duration": 9351,
+        "timestamp": "2025-12-16T12:31:40.927Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1172,
+        "timestamp": "2025-12-16T12:32:37.825Z",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "demo.spec.ts::has title": [
+      {
+        "passed": false,
+        "duration": 9432,
+        "timestamp": "2025-12-16T12:31:40.927Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 872,
+        "timestamp": "2025-12-16T12:32:37.825Z",
+        "skipped": false,
+        "retry": 0
+      }
+    ]
+  },
+  "summaries": [
+    {
+      "runId": "run-1765888288634",
+      "timestamp": "2025-12-16T12:31:28.634Z",
+      "total": 2,
+      "passed": 1,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 12291,
+      "passRate": 50
+    },
+    {
+      "runId": "run-1765888353963",
+      "timestamp": "2025-12-16T12:32:33.963Z",
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 1,
+      "slow": 0,
+      "duration": 3861,
+      "passRate": 100
+    }
+  ]
+}
